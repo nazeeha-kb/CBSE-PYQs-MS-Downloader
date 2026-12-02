@@ -1,0 +1,4 @@
+requests>=2.31
+beautifulsoup4>=4.12
+tqdm>=4.66        # optional: progress bar
+pypdf>=4.0        # optional but recommended: lets the tool read a PDF's header to settle conflicting labels
